@@ -25,7 +25,7 @@
     "maxChunkSize": "200kb"
   },
   "dependencies": {
-    "dompurify": "^3.4.8",
+    "dompurify": "^3.4.10",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
