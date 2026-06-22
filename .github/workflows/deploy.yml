@@ -41,7 +41,7 @@ jobs:
       DISTRIBUTION_ID: EGFCTGJJEER89
       SSM_ENV: dev
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '20'
@@ -103,7 +103,7 @@ jobs:
       DISTRIBUTION_ID: E229NB0LSTX2V8
       SSM_ENV: prod
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '20'
